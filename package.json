@@ -32,7 +32,7 @@
     "yaml": "2.8.3"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.9",
+    "@astrojs/check": "0.9.12",
     "@pagefind/default-ui": "1.5.2",
     "@shikijs/transformers": "4.5.0",
     "@tailwindcss/typography": "0.5.20",
