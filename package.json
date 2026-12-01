@@ -38,7 +38,7 @@
     "@tailwindcss/typography": "0.5.20",
     "@types/lodash.kebabcase": "4.1.9",
     "@typescript-eslint/parser": "8.74.0",
-    "eslint": "10.6.0",
+    "eslint": "10.16.0",
     "eslint-plugin-astro": "2.1.1",
     "pagefind": "1.5.2",
     "prettier": "3.9.3",
